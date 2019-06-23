@@ -1,8 +1,8 @@
 # API List
 
 * [status](https://github.com/metahashorg/Node-InfrastructureTorrent/wiki/Usage#status)
-* [get-count-blocks](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#get-count-blocks)
-* [get-statistic](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#get-statistic)
+* [get-count-blocks](https://github.com/metahashorg/Node-InfrastructureTorrent/wiki/Usage#get-count-blocks)
+* [get-statistic](https://github.com/metahashorg/Node-InfrastructureTorrent/wiki/Usage#get-statistic)
 
 # API Reference
 
