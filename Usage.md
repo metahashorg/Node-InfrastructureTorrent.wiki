@@ -3,7 +3,7 @@
 * [GET_BLOCK_BY_HASH]()
 * [GET_BLOCK_BY_NUMBER]()
 * [GET_BLOCKS]()
-* [GET_COUNT_BLOCKS]()
+* [GET_COUNT_BLOCKS](https://github.com/metahashorg/Node-Torrent/wiki/Usage#get-count-blocks)
 * [GET_DUMP_BLOCK_BY_HASH]()
 * [GET_DUMP_BLOCK_BY_NUMBER]()
 * [GET_DUMPS_BLOCKS_BY_HASH]()
