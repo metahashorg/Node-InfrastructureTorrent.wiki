@@ -1,3 +1,12 @@
-# API List
+# API List InfrastructureTorrent
 
-The full API list can be found in the main repository's wiki pages in the [Usage](https://github.com/metahashorg/Node-Torrent/wiki/Usage) section.
+* [GET_BLOCK_BY_HASH]()
+* [GET_BLOCK_BY_NUMBER]()
+* [GET_BLOCKS]()
+* [GET_COUNT_BLOCKS]()
+* [GET_DUMP_BLOCK_BY_HASH]()
+* [GET_DUMP_BLOCK_BY_NUMBER]()
+* [GET_DUMPS_BLOCKS_BY_HASH]()
+* [GET_DUMPS_BLOCKS_BY_NUMBER]()
+
+Описание всех перечисленных выше методов can be found in the main repository's wiki pages in the [Usage](https://github.com/metahashorg/Node-Torrent/wiki/Usage) section.
