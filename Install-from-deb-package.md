@@ -2,8 +2,8 @@ Please pay attention that this package can **ONLY** be installed on devices runn
 
 In order to run Infrastructure torrent node you have to do the following:
 1. `apt install libgoogle-perftools4` (this library is required for installing this particular deb package)
-2. `wget LINK` 
-3. `dpkg i- NAME OF THE FILE`
+2. `wget LINK` (Пожалуйста, указывайте ссылку на последнюю версию из [релизов](https://github.com/metahashorg/Node-InfrastructureTorrent/releases). Для версии 1.0 [ссылка](https://github.com/metahashorg/Node-InfrastructureTorrent/releases/download/v1.0/torrent_node))
+3. `dpkg i- NAME OF THE FILE` (NAME OF THE FILE - текущее имя deb-пакета. Для версии 1.0: `metahash-torrent_1.0.deb`)
 4. `cd opt/torrent`
 5. `./torrent.sh start`
 
