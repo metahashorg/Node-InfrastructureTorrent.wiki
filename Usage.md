@@ -1,8 +1,8 @@
 # API List InfrastructureTorrent
 
 * [GET_BLOCK_BY_HASH](https://github.com/metahashorg/Node-Torrent/wiki/Usage#get-block-by-hash)
-* [GET_BLOCK_BY_NUMBER]()
-* [GET_BLOCKS]()
+* [GET_BLOCK_BY_NUMBER](https://github.com/metahashorg/Node-Torrent/wiki/Usage#get-block-by-number)
+* [GET_BLOCKS](https://github.com/metahashorg/Node-Torrent/wiki/Usage#get-blocks)
 * [GET_COUNT_BLOCKS](https://github.com/metahashorg/Node-Torrent/wiki/Usage#get-count-blocks)
 * [GET_DUMP_BLOCK_BY_HASH]()
 * [GET_DUMP_BLOCK_BY_NUMBER]()
