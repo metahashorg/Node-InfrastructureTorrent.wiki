@@ -1,0 +1,22 @@
+Please pay attention that this package can **ONLY** be installed on devices running **UBUNTU 18**.
+
+In order to run Infrastructure torrent node you have to do the following:
+1. `apt install libgoogle-perftools4` (this library is required for installing this particular deb package)
+2. `wget LINK` 
+3. `dpkg i- NAME OF THE FILE`
+4. `cd opt/torrent`
+5. `./torrent.sh start`
+
+Core functions of the torrent.sh script: 
+
+`./torrent.sh start`
+
+`./torrent.sh stop`
+
+`./torrent.sh status`
+
+How to view Infrastructure torrent node’s log file:
+
+`cd opt/torrent`
+
+`tail -f torrent.log`
