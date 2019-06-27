@@ -8,4 +8,4 @@
 * [GET_DUMP_BLOCK_BY_NUMBER](https://github.com/metahashorg/Node-Torrent/wiki/Usage#get-dump-block-by-number)
 * [status](https://github.com/metahashorg/Node-Torrent/wiki/Usage#status)
 
-Описание всех перечисленных выше методов can be found in the main repository's wiki pages in the [Usage](https://github.com/metahashorg/Node-Torrent/wiki/Usage) section.
+Description of all methods listed above can be found in the main repository's wiki pages in the [Usage](https://github.com/metahashorg/Node-Torrent/wiki/Usage) section.
