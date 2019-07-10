@@ -7,5 +7,6 @@
 * [get-dump-block-by-hash](https://github.com/metahashorg/Node-Torrent/wiki/Usage#get-dump-block-by-hash)
 * [get-dump-block-by-number](https://github.com/metahashorg/Node-Torrent/wiki/Usage#get-dump-block-by-number)
 * [status](https://github.com/metahashorg/Node-Torrent/wiki/Usage#status)
+* [getinfo](https://github.com/metahashorg/Node-Torrent/wiki/Usage#getinfo)
 
 Description of all methods listed above can be found in the main repository's wiki pages in the [Usage](https://github.com/metahashorg/Node-Torrent/wiki/Usage) section.
