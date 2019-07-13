@@ -10,7 +10,7 @@ In order to run Infrastructure torrent node you have to do the following:
 To run torrent, you have to add the file containing your private key to the folder containing torrent. Сlick [here](https://metahash.readme.io/docs/server-setup-faq#section-where-to-get-the-private-keys-proxy_key) for information about where to get the private key.
 
 Example: 
-`0x007ff2d508be12392be5a381ca07b55c8fd02d09192a9b5cf4.ec.priv`
+`0x007ff2d508be12392be5a381ca07b55c8fd02d09192a9b5cf4.raw.prv`
 
 Besides, you have to configure your config file. To do it, add the row with the name of your file containing private key.
 
