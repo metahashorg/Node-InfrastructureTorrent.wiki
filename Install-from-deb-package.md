@@ -1,4 +1,4 @@
-Please pay attention that this package can **ONLY** be installed on devices running **UBUNTU 18**.
+Please pay attention that this package can be installed on devices running **UBUNTU 18 (20 is also suitable)**.
 
 In order to run Infrastructure torrent node you have to do the following:
 1. `wget LINK` (Please, put in here the link to the latest [released](https://github.com/metahashorg/Node-InfrastructureTorrent/releases) version. For version 1.0 [LINK](https://github.com/metahashorg/Node-InfrastructureTorrent/releases/download/v1.0/metahash-torrent_1.0.deb))
